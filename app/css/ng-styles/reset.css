@@ -1,0 +1,65 @@
+/* Reset box model and remove default margins and paddings */
+html,
+body,
+div,
+span,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p,
+a,
+img,
+ul,
+ol,
+li,
+form,
+label,
+table,
+td,
+th {
+    margin: 0;
+    padding: 0;
+    border: 0;
+    font-size: 100%;
+    font-weight: inherit;
+    vertical-align: baseline;
+    box-sizing: border-box;
+}
+
+/* Normalize heading styles */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-weight: normal;
+    text-decoration: none;
+}
+
+/* List styles */
+ol {
+    padding-left: var(--spacing-medium);
+}
+
+/* Remove default hyperlink styles */
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* Remove default table styles */
+table {
+    border-collapse: collapse;
+    border-spacing: 0;
+}
+
+/* Set images to display as blocks by default */
+img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+}

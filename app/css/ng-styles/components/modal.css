@@ -1,0 +1,113 @@
+/* Modal container */
+.modal-container {
+    position: fixed;
+    top: 0;
+    left: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+}
+
+/* Modal content */
+.modal-content {
+    position: relative;
+    background-color: var(--secondary-color);
+    padding: var(--spacing-large);
+    border-radius: var(--border-radius);
+}
+
+@media (min-width: 769px) {
+    .modal-content {
+        width: 600px;
+    }
+}
+
+
+.modal-content p {
+    padding: 0 var(--spacing-large);
+}
+
+/* Modal close icon */
+.modal-close {
+    position: absolute;
+    top: 16px;
+    left: 24px;
+    width: 32px;
+    height: 32px;
+    cursor: pointer;
+}
+
+.modal-exclamation {
+    margin-left: 12px;
+}
+
+.modal-text-overflow {
+    max-height: 400px;
+    position: relative;
+    margin-bottom: 0;
+}
+
+.modal-text-overflow::after {
+    content: "";
+    position: absolute;
+    width: 100%;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 70px;
+    background: linear-gradient(rgba(255, 255, 255, 0), var(--secondary-color));
+}
+
+.modal-text {
+    overflow: auto;
+    max-height: 400px
+}
+
+.modal-text iframe {
+    height: 500px;
+    width: 100%;
+}
+
+.modal-text::after {
+    content: '';
+    height: 80px;
+    display: block;
+}
+
+.modal-caption {
+    padding: var(--spacing-medium)
+}
+
+/* Modal header */
+.modal-header {
+    margin-top: var(--spacing-large);
+    padding-top: var(--spacing-large);
+    border-bottom: none;
+}
+
+.modal-header.error-exclamation {
+    margin-top: 0;
+}
+
+/* Modal buttons container */
+.modal-buttons {
+    display: flex;
+    justify-content: flex-end;
+    flex-direction: column;
+    align-items: center;
+}
+
+.modal-buttons button {
+    margin: var(--spacing-small);
+    max-width: 470px;
+}
+
+/* Modal button */
+.modal-button {
+    margin-left: 10px;
+}
+
+.no-pad-span p {
+    padding: 0;
+}

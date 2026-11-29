@@ -1,0 +1,21 @@
+.school-logos-container {
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    margin: var(--spacing-large) 0;
+}
+
+.school-logos-row {
+    display: flex;
+    justify-content: space-between;
+    max-width: 570px;
+    margin-bottom: var(--spacing-large);
+}
+
+.school-logos-row img {
+    width: 30%; /* Adjust the width as needed */
+    max-height: 100px; /* Adjust the maximum height as needed */
+    object-fit: contain;
+    padding: var(--spacing-small);
+}

@@ -1,0 +1,321 @@
+/* Margin and padding classes */
+.mt-neg-1 {
+    margin-top: -8px;
+}
+
+.mt-1 {
+    margin-top: var(--spacing-unit);
+}
+
+.mt-2 {
+    margin-top: calc(2 * var(--spacing-unit));
+}
+
+.mt-3 {
+    margin-top: calc(3 * var(--spacing-unit));
+}
+
+.mb-1 {
+    margin-bottom: var(--spacing-unit);
+}
+
+.mb-2 {
+    margin-bottom: calc(2 * var(--spacing-unit));
+}
+
+.mb-3 {
+    margin-bottom: calc(3 * var(--spacing-unit));
+}
+
+.pt-1 {
+    padding-top: var(--spacing-unit);
+}
+
+.pt-2 {
+    padding-top: calc(2 * var(--spacing-unit));
+}
+
+.pt-3 {
+    padding-top: calc(3 * var(--spacing-unit));
+}
+
+.pb-1 {
+    padding-bottom: var(--spacing-unit);
+}
+
+.pb-2 {
+    padding-bottom: calc(2 * var(--spacing-unit));
+}
+
+.pb-3 {
+    padding-bottom: calc(3 * var(--spacing-unit));
+}
+
+.px-1 {
+    padding-left: var(--spacing-unit);
+    padding-right: var(--spacing-unit);
+}
+
+.px-2 {
+    padding-left: calc(2 * var(--spacing-unit));
+    padding-right: calc(2 * var(--spacing-unit));
+}
+
+.px-3 {
+    padding-left: calc(3 * var(--spacing-unit));
+    padding-right: calc(3 * var(--spacing-unit));
+}
+
+.py-1 {
+    padding-top: var(--spacing-unit);
+    padding-bottom: var(--spacing-unit);
+}
+
+.py-2 {
+    padding-top: calc(2 * var(--spacing-unit));
+    padding-bottom: calc(2 * var(--spacing-unit));
+}
+
+.py-3 {
+    padding-top: calc(3 * var(--spacing-unit));
+    padding-bottom: calc(3 * var(--spacing-unit));
+}
+
+.mx-1 {
+    margin-left: var(--spacing-unit);
+    margin-right: var(--spacing-unit);
+}
+
+.mx-2 {
+    margin-left: calc(2 * var(--spacing-unit));
+    margin-right: calc(2 * var(--spacing-unit));
+}
+
+.mx-3 {
+    margin-left: calc(3 * var(--spacing-unit));
+    margin-right: calc(3 * var(--spacing-unit));
+}
+
+.my-1 {
+    margin-top: var(--spacing-unit);
+    margin-bottom: var(--spacing-unit);
+}
+
+.my-2 {
+    margin-top: calc(2 * var(--spacing-unit));
+    margin-bottom: calc(2 * var(--spacing-unit));
+}
+
+.my-3 {
+    margin-top: calc(3 * var(--spacing-unit));
+    margin-bottom: calc(3 * var(--spacing-unit));
+}
+
+.pl-1 {
+    padding-left: var(--spacing-unit);
+}
+
+.pl-2 {
+    padding-left: calc(2 * var(--spacing-unit));
+}
+
+.pl-3 {
+    padding-left: calc(3 * var(--spacing-unit));
+}
+
+.pr-1 {
+    padding-right: var(--spacing-unit);
+}
+
+.pr-2 {
+    padding-right: calc(2 * var(--spacing-unit));
+}
+
+.pr-3 {
+    padding-right: calc(3 * var(--spacing-unit));
+}
+
+.ml-1 {
+    margin-left: var(--spacing-unit);
+}
+
+.ml-2 {
+    margin-left: calc(2 * var(--spacing-unit));
+}
+
+.ml-3 {
+    margin-left: calc(3 * var(--spacing-unit));
+}
+
+.mr-1 {
+    margin-right: var(--spacing-unit);
+}
+
+.mr-2 {
+    margin-right: calc(2 * var(--spacing-unit));
+}
+
+.mr-3 {
+    margin-right: calc(3 * var(--spacing-unit));
+}
+
+/* Mobile-specific spacing */
+@media (max-width: 576px) {
+    .mt-1m {
+        margin-top: var(--spacing-unit);
+    }
+
+    .mt-2m {
+        margin-top: calc(2 * var(--spacing-unit));
+    }
+
+    .mt-3m {
+        margin-top: calc(3 * var(--spacing-unit));
+    }
+
+    .mb-1m {
+        margin-bottom: var(--spacing-unit);
+    }
+
+    .mb-2m {
+        margin-bottom: calc(2 * var(--spacing-unit));
+    }
+
+    .mb-3m {
+        margin-bottom: calc(3 * var(--spacing-unit));
+    }
+
+    .pt-1m {
+        padding-top: var(--spacing-unit);
+    }
+
+    .pt-2m {
+        padding-top: calc(2 * var(--spacing-unit));
+    }
+
+    .pt-3m {
+        padding-top: calc(3 * var(--spacing-unit));
+    }
+
+    .pb-1m {
+        padding-bottom: var(--spacing-unit);
+    }
+
+    .pb-2m {
+        padding-bottom: calc(2 * var(--spacing-unit));
+    }
+
+    .pb-3m {
+        padding-bottom: calc(3 * var(--spacing-unit));
+    }
+
+    .px-1m {
+        padding-left: var(--spacing-unit);
+        padding-right: var(--spacing-unit);
+    }
+
+    .px-2m {
+        padding-left: calc(2 * var(--spacing-unit));
+        padding-right: calc(2 * var(--spacing-unit));
+    }
+
+    .px-3m {
+        padding-left: calc(3 * var(--spacing-unit));
+        padding-right: calc(3 * var(--spacing-unit));
+    }
+
+    .py-1m {
+        padding-top: var(--spacing-unit);
+        padding-bottom: var(--spacing-unit);
+    }
+
+    .py-2m {
+        padding-top: calc(2 * var(--spacing-unit));
+        padding-bottom: calc(2 * var(--spacing-unit));
+    }
+
+    .py-3m {
+        padding-top: calc(3 * var(--spacing-unit));
+        padding-bottom: calc(3 * var(--spacing-unit));
+    }
+
+    .mx-1m {
+        margin-left: var(--spacing-unit);
+        margin-right: var(--spacing-unit);
+    }
+
+    .mx-2m {
+        margin-left: calc(2 * var(--spacing-unit));
+        margin-right: calc(2 * var(--spacing-unit));
+    }
+
+    .mx-3m {
+        margin-left: calc(3 * var(--spacing-unit));
+        margin-right: calc(3 * var(--spacing-unit));
+    }
+
+    .my-1m {
+        margin-top: var(--spacing-unit);
+        margin-bottom: var(--spacing-unit);
+    }
+
+    .my-2m {
+        margin-top: calc(2 * var(--spacing-unit));
+        margin-bottom: calc(2 * var(--spacing-unit));
+    }
+
+    .my-3m {
+        margin-top: calc(3 * var(--spacing-unit));
+        margin-bottom: calc(3 * var(--spacing-unit));
+    }
+
+    .pl-1m {
+        padding-left: var(--spacing-unit);
+    }
+
+    .pl-2m {
+        padding-left: calc(2 * var(--spacing-unit));
+    }
+
+    .pl-3m {
+        padding-left: calc(3 * var(--spacing-unit));
+    }
+
+    .pr-1m {
+        padding-right: var(--spacing-unit);
+    }
+
+    .pr-2m {
+        padding-right: calc(2 * var(--spacing-unit));
+    }
+
+    .pr-3m {
+        padding-right: calc(3 * var(--spacing-unit));
+    }
+
+    .ml-1m {
+        margin-left: var(--spacing-unit);
+    }
+
+    .ml-2m {
+        margin-left: calc(2 * var(--spacing-unit));
+    }
+
+    .ml-3m {
+        margin-left: calc(3 * var(--spacing-unit));
+    }
+
+    .mr-1m {
+        margin-right: var(--spacing-unit);
+    }
+
+    .mr-2m {
+        margin-right: calc(2 * var(--spacing-unit));
+    }
+
+    .mr-3m {
+        margin-right: calc(3 * var(--spacing-unit));
+    }
+}
+
+

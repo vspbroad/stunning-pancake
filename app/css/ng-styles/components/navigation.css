@@ -1,0 +1,55 @@
+.overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(215, 215, 215, 0.25);
+    backdrop-filter: blur(24px);
+    z-index: 9998;
+    display: flex;
+    justify-content: right;
+    opacity: 0;
+    transition: opacity 0.3s ease-in-out;
+    pointer-events: none;
+}
+
+.overlay.active {
+    opacity: 1;
+    pointer-events: auto;
+}
+
+.menu-content {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    justify-content: flex-start;
+    position: absolute;
+    top: 96px;
+    right: 86px;
+}
+
+.menu-button {
+    background-color: var(--accent-two-color);
+    border: none;
+    color: var(--secondary-color);
+    padding: 4px 12px;
+    border-radius: 0;
+    margin-bottom: 8px;
+    font-size: var(--base-font-size);
+    cursor: pointer;
+}
+
+.menu-button:hover {
+    background-color: var(--accent-one-color);
+    transition: var(--transition-duration) ease-in-out;
+
+}
+
+
+@media (max-width: 576px) {
+    .menu-content {
+        top: 96px;
+        right: 30px;
+    }
+}

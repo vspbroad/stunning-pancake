@@ -1,0 +1,97 @@
+/* Success Notification */
+.success-notification {
+    position: relative;
+    display: flex;
+    align-items: flex-start;
+    background-color: var(--success-color-light);
+    color: var(--success-color-dark);
+    border: 3px solid var(--success-color-mid);
+    border-radius: var(--border-radius);
+    padding: var(--spacing-medium);
+    margin-bottom: 10px;
+    width: 100%;
+    font-size: 0.8rem;
+}
+
+.success-notification::before {
+    content: '';
+    position: absolute;
+    bottom: -11.5px;
+    left: 30px;
+    width: 19px;
+    height: 19px;
+    transform: rotate(45deg);
+    background-color: var(--success-color-light);
+    border-left: none;
+    border-right: 3px solid var(--success-color-mid);
+    border-bottom: 3px solid var(--success-color-mid);
+    border-top: none;
+}
+
+/* Information Notification */
+.info-notification {
+    position: relative;
+    display: flex;
+    align-items: flex-start;
+    background-color: var(--info-color-light);
+    color: var(--info-color-dark);
+    border: 3px solid var(--info-color);
+    border-radius: var(--border-radius);
+    padding: var(--spacing-medium);
+    margin-bottom: 10px;
+    width: 100%;
+    font-size: 0.8rem;
+}
+
+.info-notification::before {
+    content: '';
+    position: absolute;
+    bottom: -11.5px;
+    left: 30px;
+    width: 19px;
+    height: 19px;
+    transform: rotate(45deg);
+    background-color: var(--info-color-light);
+    border-left: none;
+    border-right: 3px solid var(--info-color);
+    border-bottom: 3px solid var(--info-color);
+    border-top: none;
+}
+
+
+/* Information Notification */
+.error-notification {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    background-color: var(--error-color-light);
+    color: var(--error-color-dark);
+    border: 3px solid var(--error-color);
+    border-radius: var(--border-radius);
+    padding: var(--spacing-medium);
+    margin-bottom: -16px;
+    width: 100%;
+    font-size: 0.8rem;
+}
+
+.error-notification::before {
+    content: '';
+    position: absolute;
+    bottom: -11.5px;
+    left: 30px;
+    width: 19px;
+    height: 19px;
+    transform: rotate(45deg);
+    background-color: var(--error-color-light);
+    border-left: none;
+    border-right: 3px solid var(--error-color);
+    border-bottom: 3px solid var(--error-color);
+    border-top: none;
+}
+
+.error-notification span {
+    display: flex;
+    align-items: flex-start;
+    padding-bottom: var(--spacing-medium)
+}

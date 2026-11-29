@@ -1,0 +1,245 @@
+
+.header-carousel {
+    display: flex;
+    flex-direction: column;
+    padding: 0;
+}
+
+.carousel {
+    position: relative;
+    height: 315px;
+}
+
+.carousel .carousel-indicators {
+    bottom: -40px;
+}
+
+.carousel .carousel-indicators li {
+    background-color: var(--neutral-secondary-color);
+    height: 15px;
+    width: 15px;
+}
+
+.carousel .carousel-indicators .active {
+    background-color: var(--neutral-primary-color);
+}
+
+.carousel-inner {
+    position: relative;
+    width: 100%;
+}
+
+.carousel-inner .item {
+    display: none;
+    position: relative;
+}
+
+.carousel-inner .item.active {
+    display: flex;
+    flex-direction: column;
+}
+
+.carousel-inner .gs-panel {
+    display: flex;
+    flex-direction: row;
+    padding: 0;
+}
+
+.carousel-inner .content {
+    display: flex;
+    flex-direction: column;
+    align-content: flex-start;
+    justify-content: space-evenly;
+    flex: auto;
+}
+
+.carousel-inner .gs-header-list {
+    list-style: disc outside;
+    margin-left: 5px;
+}
+
+.carousel-inner .image-block {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    flex: 0 0 100%;
+    position:relative;
+}
+
+.carousel-inner .image-block .image {
+    height: auto;
+    width: 100%;
+}
+
+@media (min-width: 576px) {
+    .header-carousel {
+        padding: 0 var(--spacing-large);
+    }
+
+    .carousel-inner .gs-panel {
+        flex-direction: row;
+        padding: var(--spacing-medium);
+    }
+
+    .carousel-inner .gs-header-list {
+        list-style: disc outside;
+        margin-left: 24px;
+    }
+
+    .carousel-inner .content {
+        flex-direction: column;
+        align-content: flex-start;
+        justify-content: space-evenly;
+    }
+
+    .carousel-inner .image-block {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        flex: 0 0 350px;
+    }
+
+    .carousel-inner .image-block .image {
+        /*height: 351px;*/
+        min-width: 358px;
+    }
+
+    .carousel-inner .item.active {
+        display: flex;
+        flex-direction: row;
+    }
+}
+
+@media (min-width: 577px) and (max-width: 820px) {
+    .carousel {
+        height: 320px;
+    }
+
+    .carousel-inner .item.active {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .carousel-inner .image-block {
+        display: none;
+    }
+}
+
+.ng-text-overlay {
+    position: absolute;
+    top: 63px;
+    left: 20px;
+    width: 55%;
+    height: 100%;
+    z-index: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    font-size: 13px;
+    line-height: 20px;
+}
+
+.ng-text-overlay ul {
+    list-style: disc;
+    padding-left: var(--spacing-medium);
+    margin-top: var(--spacing-medium);
+}
+
+.ng-text-overlay ul li {
+    line-height: 20px;
+}
+
+@media (max-width: 576px) {
+    .carousel {
+        height: 300px;
+    }
+}
+
+
+.header-hero {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+}
+
+.hero-content {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    max-width: 100%;
+}
+
+@media (min-width: 577px) and (max-width: 820px) {
+    .header-hero {
+        padding: 0 var(--spacing-large);
+    }
+
+    .gs-panel {
+        padding: var(--spacing-large);
+        margin-bottom: var(--spacing-large);
+    }
+
+    .gs-panel.show-tablet .image {
+        width: 100%;
+        max-width: 380px;
+        margin: 0 auto;
+        display: block;
+    }
+}
+
+@media (min-width: 821px) {
+    .header-hero {
+        padding: 0 var(--spacing-large);
+    }
+
+    .hero-content {
+        flex-direction: row;
+        align-items: stretch;
+        max-width: 1170px;
+        margin: 0 auto;
+    }
+
+    .gs-panel {
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        padding: var(--spacing-large);
+        margin-bottom: 0;
+    }
+
+    .image-block {
+        flex: 0 0 380px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .image-block .image.show-web {
+        width: 100%;
+        max-width: 420px;
+        height: auto;
+    }
+}
+
+@media (min-width: 1200px) {
+    .hero-content {
+        max-width: 1170px;
+    }
+
+    .image-block {
+        flex: 0 0 420px;
+    }
+}
+
+.gs-header-list {
+    list-style: disc outside;
+    margin-left: 24px;
+}
+@media (max-width: 575px) {
+    .gs-header-list {
+        margin-left: 5px;
+    }
+}

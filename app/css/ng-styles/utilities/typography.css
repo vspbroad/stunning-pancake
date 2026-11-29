@@ -1,0 +1,165 @@
+
+
+/* Default heading styles for web devices */
+h1 {
+    font-family: 'Museo Slab', serif;
+    font-size: var(--heading1-font-size-web);
+    color: var(--primary-color);
+    font-weight: bolder;
+}
+
+h2 {
+    font-family: 'Museo Slab', serif;
+    font-size: var(--heading2-font-size-web);
+    color: var(--primary-color);
+    font-weight: bolder;
+
+}
+
+h3 {
+    font-family: 'Museo Slab', serif;
+    font-size: var(--heading3-font-size-web);
+    color: var(--primary-color);
+    font-weight: bolder;
+}
+
+/* Media query for mobile devices */
+@media (max-width: 576px) {
+    h1 {
+        font-size: var(--heading1-font-size-mobile);
+    }
+
+    h2 {
+        font-size: var(--heading2-font-size-mobile);
+    }
+
+    h3 {
+        font-size: var(--heading3-font-size-mobile);
+    }
+}
+
+.web-heading-1-size {
+    font-size: var(--heading1-font-size-web);
+}
+
+.web-heading-2-size {
+    font-size: var(--heading2-font-size-web);
+}
+
+.web-heading-3-size {
+    font-size: var(--heading3-font-size-web);
+}
+
+p {
+    color: var(--neutral-primary-color);
+    line-height: var(--base-line-height);
+}
+
+.ng-eyebrow-header {
+    font-family: 'Lato', sans-serif;
+    color: var(--neutral-primary-color);
+    font-size: calc(0.8 * var(--base-font-size));
+    font-style: normal;
+    font-weight: 300;
+    line-height: 18px;
+    letter-spacing: 0.6px;
+    text-transform: uppercase;
+}
+
+.ng-eyebrow-header-bold {
+    font-family: 'Lato', sans-serif;
+    color: var(--neutral-primary-color);
+    font-size: calc(0.8 * var(--base-font-size));
+    font-style: normal;
+    line-height: 18px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    font-weight: bold;
+}
+
+ul, li {
+    line-height: var(--base-line-height);
+}
+
+a {
+    color: var(--link-color);
+    text-decoration: underline;
+    cursor: pointer;
+    transition: color 0.2s ease-in-out;
+}
+
+
+a:hover {
+    color: var(--link-color);
+    text-decoration: none;
+}
+
+a:focus {
+    outline: none;
+    box-shadow: 0 0 0 2px var(--accent-two-color);
+    color: var(--accent-two-color)
+}
+
+a:active {
+    transform: translateY(1px);
+}
+
+.text-bold {
+    font-weight: bold;
+}
+
+.text-normal {
+    font-weight: normal;
+}
+
+.text-primary {
+    color: var(--primary-color);
+}
+
+.text-secondary {
+    color: var(--secondary-color);
+}
+
+.text-accent {
+    color: var(--accent-one-color);
+}
+
+.text-success {
+    color: var(--success-color);
+}
+
+.text-link {
+    color: var(--link-color);
+}
+
+.font-normal {
+    font-size: 1rem;
+}
+
+.font-small {
+    font-size: 0.8rem;
+}
+
+.font-medium {
+    font-size: 1.2rem
+}
+
+.text-center {
+    text-align: center;
+}
+
+.text-underline {
+    text-decoration: underline;
+}
+
+.text-none {
+    text-decoration: none;
+}
+
+.clickable {
+    cursor: pointer;
+}
+
+.text-capitalize {
+    text-transform: capitalize;
+}

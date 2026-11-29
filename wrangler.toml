@@ -1,0 +1,9 @@
+name = "your-next-app-name"
+main = ".open-next/worker.js"
+compatibility_date = "2024-09-23"
+compatibility_flags = ["nodejs_compat"]
+
+# OpenNext requires assets to be routed correctly
+[assets]
+directory = ".open-next/assets"
+binding = "ASSETS"

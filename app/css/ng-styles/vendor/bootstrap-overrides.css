@@ -1,0 +1,10 @@
+.panel-default>.panel-heading {
+    color: var(--primary-color);
+    background-color: var(--secondary);
+    border: none;
+    padding: 5px 0 0 0;
+}
+
+.panel-title>a {
+    text-decoration: none;
+}

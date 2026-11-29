@@ -1,0 +1,22 @@
+.icon-container {
+    display: flex;
+    justify-content: flex-start;
+    margin-top: var(--spacing-medium);
+}
+
+.verified-icon {
+    width: 48px;
+    height: 48px;
+}
+
+.image-container {
+    display: flex;
+    justify-content: center;
+    margin-top: var(--spacing-large);
+    margin-bottom: var(--spacing-large);
+}
+
+.mobile-verified-image {
+    max-width: 100%;
+    height: auto;
+}

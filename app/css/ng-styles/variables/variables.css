@@ -1,0 +1,108 @@
+/* Border radius */
+:root {
+    --border-radius: 2px;
+}
+
+/* Colors */
+:root {
+    --primary-color: #1C1C1C;
+    --secondary-color: #FFFFFF;
+    --neutral-primary-color: #636363;
+    --neutral-secondary-color: #D7D7D7;
+    --accent-one-color: #79BDE9;
+    --accent-one-color-darkened: #529BCB;
+    --accent-one-color-lightened: #A7D7F4;
+    --accent-two-color: #002857;
+    --accent-three-color: #063DFF;
+    --accent-four-color: #04CEE7;
+    --error-color: #C70006;
+    --error-color-light: #E05550;
+    --error-color-dark: #9A0004;
+    --info-color: #FBE7A1;
+    --info-color-dark: #634F12;
+    --info-color-light: #FDF4D0;
+    --success-color: #007053;
+    --success-color-light: #3C9E81;
+    --success-color-mid: #33D5A2;
+    --success-color-dark: #004C38;
+    --refund-color-1: #CDF5FA;
+    --refund-color-2: #CCF5E8;
+    --refund-color-3: #EFD6FF;
+    --refund-color-4: #FBE7A1;
+    --link-color: #063DFF;
+}
+
+/* Font family */
+:root {
+    --font-family: 'sailec', sans-serif;
+    --heading-font-family: 'sailec', sans-serif;
+}
+
+/* Spacing */
+:root {
+    --spacing-unit: 8px;
+    --spacing-small: var(--spacing-unit);
+    --spacing-medium: calc(2 * var(--spacing-unit));
+    --spacing-large: calc(3 * var(--spacing-unit));
+}
+
+/* Typography */
+:root {
+    --base-font-size: 16px;
+    --base-line-height: 24px;
+    --heading-font-weight: bold;
+}
+
+/* Heading Font Sizes */
+:root {
+    --heading1-font-size-web: 50px;
+    --heading2-font-size-web: 29px;
+    --heading3-font-size-web: 18px;
+
+    --heading1-font-size-mobile: 34px;
+    --heading2-font-size-mobile: 29px;
+    --heading3-font-size-mobile: 18px;
+}
+
+
+
+/* Breakpoints */
+:root {
+    --breakpoint-small: 576px;
+    --breakpoint-medium: 820px;
+    --breakpoint-large: 992px;
+    --breakpoint-xlarge: 1200px;
+    --breakpoint-xxlarge: 1400px;
+}
+
+/* Max-width Breakpoints */
+:root {
+    --max-width-small: 576px;
+    --max-width-medium: 820px;
+    --max-width-large: 992px;
+    --max-width-xlarge: 1200px;
+}
+
+/* Z-Index */
+:root {
+    --z-index-dropdown: 100;
+    --z-index-modal: 200;
+    --z-index-overlay: 300;
+}
+
+/* Box Shadow */
+:root {
+    --box-shadow: 0px 1px 5px 0px rgba(0, 0, 0, 0.10);
+}
+
+/* Transition and Animation Durations */
+:root {
+    --transition-duration: 0.3s;
+    --animation-duration: 1s;
+}
+
+/* Variables */
+:root {
+    --progress: 0;
+    /* Other variables */
+}

@@ -1,0 +1,30 @@
+.mw-100 {
+    max-width: 100%;
+}
+
+.mw-95 {
+    max-width: 95%;
+}
+
+.mw-90 {
+    max-width: 90%;
+}
+
+.mw-85 {
+    max-width: 85%;
+}
+
+
+.mw-80 {
+    max-width: 80%;
+}
+
+.mw-570 {
+    max-width: 570px;
+    margin: 0 auto;
+    text-align: left;
+}
+
+.w-100 {
+    width: 100%
+}

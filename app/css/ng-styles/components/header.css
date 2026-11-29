@@ -1,0 +1,189 @@
+.ng-navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 96px;
+    width: 100%;
+    padding: 12px 82px;
+    /*background-color: var(--secondary-color);*/
+    color: var(--primary-color);
+    z-index: 9999;
+    position: fixed;
+    top:0;
+    left:0;
+    transition: var(--transition-duration) ease-in-out;
+}
+
+.white-bg {
+    background-color: var(--secondary-color);
+    transition: var(--transition-duration) ease-in-out;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+
+.ng-navbar-logo {
+    width: 200px;
+}
+
+.ng-navbar-actions {
+    display: flex;
+    align-items: center;
+}
+
+.ng-login-button {
+    background-color: var(--accent-two-color);
+    border: var(--accent-two-color);
+    color: var(--secondary-color);
+    display: flex;
+    align-items: flex-start;
+    padding: 4px 12px;
+    border-radius: 0;
+}
+
+.ng-login-button:hover {
+    background-color: var(--accent-one-color);
+    transition: var(--transition-duration) ease-in-out;
+}
+
+.ng-navbar-divider {
+    padding: 0 8px;
+    color: var(--accent-two-color);
+    font-size: 30px;
+    font-weight: lighter;
+}
+
+.ng-navbar-cta {
+    margin-right: 8px;
+    display: flex;
+    flex-direction: row;
+    font-weight: bold;
+    cursor: pointer;
+    color: var(--accent-two-color);
+}
+
+.ng-navbar-cta-mobile {
+    display: none;
+}
+
+.ng-menu-button {
+    display: none;
+}
+
+/* Media query for mobile devices */
+@media (max-width: 576px) {
+    .ng-navbar {
+        padding: 12px 24px;
+    }
+
+    .ng-navbar-actions {
+        flex-basis: 100%;
+        justify-content: flex-end;
+    }
+
+    .ng-login-button {
+        margin-right: 8px;
+        display: none;
+    }
+
+    .ng-navbar-divider {
+        display: none;
+    }
+
+    .ng-navbar-cta {
+        display: none;
+    }
+
+    .ng-navbar-cta-mobile {
+        margin-right: 8px;
+        display: flex;
+        flex-direction: row;
+        font-weight: bold;
+        cursor: pointer;
+    }
+
+    .ng-menu-button {
+        display: inline-block;
+        background-color: var(--accent-two-color);
+        color: var(--secondary-color);
+        padding: 4px 12px;
+        border-radius: 0;
+    }
+}
+
+.ng-page-header {
+    position: relative;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    height: 60px;
+}
+
+.ng-page-header .arrow {
+    position: relative;
+    z-index: 1;
+    cursor: pointer;
+}
+
+.ng-page-header .vibe-logo,
+.ng-page-header .logo,
+.ng-page-header .choice-logo {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 0;
+}
+
+
+.ng-page-header .logo {
+    width: 177px;
+}
+
+.ng-page-header .choice-logo {
+    width: 177px;
+}
+
+.ng-page-header-mobile-choice {
+    display: none;
+}
+
+@media (max-width: 820px) {
+    .ng-page-header-mobile-choice {
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        background-image: url("../../../images/ng-images/refund-choice-mobile-background.png");
+        background-size: cover;
+        padding: var(--spacing-large);
+    }
+
+
+    .ng-page-header-mobile-choice .arrow {
+        align-self: flex-start;
+        cursor: pointer;
+    }
+    .ng-page-header-mobile-choice .choice-logo {
+        width: 177px;
+        margin: 0 auto;
+        margin-top: -24px;
+    }
+
+    .mobile-choice-button-container {
+        padding: var(--spacing-large) 0;
+        border-bottom: 1px solid var(--neutral-secondary-color);
+    }
+
+    .mobile-choice-button-container p {
+        letter-spacing: 1px;
+        text-transform: uppercase;
+        line-height: 20px;
+        color: var(--secondary-color);
+        padding: var(--spacing-medium) 0 0 0;
+        font-size: 0.8rem;
+        text-align: center;
+    }
+}
+
+.ng-page-header .vibe-logo {
+    width: 160px;
+    margin: 0 auto;
+}

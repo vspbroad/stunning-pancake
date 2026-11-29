@@ -1,0 +1,96 @@
+/* Flex container styles */
+.flex-container {
+  display: flex;
+}
+
+.flex-row {
+  display: flex;
+  flex-direction: row;
+}
+
+.flex-column {
+  display: flex;
+  flex-direction: column;
+}
+
+.flex-wrap {
+  flex-wrap: wrap;
+}
+
+/* Flex item styles */
+.flex-item {
+  flex: 1;
+}
+
+.flex-50 {
+  flex: 0 0 50%;
+  max-width: 50%;
+  width: 50%;
+}
+
+.flex-60 {
+  flex: 0 0 60%;
+  max-width: 60%;
+  width: 60%;
+}
+
+.flex-40 {
+  flex: 0 0 40%;
+  max-width: 40%;
+  width: 40%;
+}
+
+/* Flex alignment utility classes */
+.align-start {
+  align-items: flex-start;
+}
+
+.align-end {
+  align-items: flex-end;
+}
+
+.align-center {
+  align-items: center;
+}
+
+.justify-start {
+  justify-content: flex-start;
+}
+
+.justify-between {
+  justify-content: space-between;
+}
+
+.justify-around {
+  justify-content: space-around;
+}
+
+.justify-end {
+  justify-content: flex-end;
+}
+
+.justify-center {
+  justify-content: center;
+}
+
+.align-justify-center {
+  align-items: center;
+  justify-content: center;
+}
+
+/* Responsive flex utility classes */
+@media (max-width: 640px) {
+  .flex-container {
+    flex-direction: column;
+  }
+}
+
+@media (min-width: 780px) {
+  .flex-row-md {
+    flex-direction: row;
+  }
+
+  .flex-column-md {
+    flex-direction: column;
+  }
+}

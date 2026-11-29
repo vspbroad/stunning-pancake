@@ -1,0 +1,394 @@
+/* Form field container */
+.form-field {
+    position: relative;
+    margin-bottom: var(--spacing-medium);
+    width: 100%;
+}
+
+/* Form field input */
+.form-field input,
+.form-field textarea {
+    width: 100%;
+    padding-top: 20px;
+    padding-left: var(--spacing-medium);
+    padding-right: var(--spacing-small);
+    border: 1px solid var(--neutral-secondary-color);
+    border-radius: var(--border-radius);
+    font-family: var(--font-family);
+    font-size: var(--base-font-size);
+    color: var(--primary-color);
+    height: 60px;
+}
+
+.help-icon-size {
+    width: 1rem;
+    height: 1rem;
+}
+
+.form-field select {
+    width: 100%;
+    padding-top: 20px;
+    padding-left: var(--spacing-medium);
+    padding-right: var(--spacing-small);
+    border: 1px solid var(--neutral-secondary-color);
+    border-radius: var(--border-radius);
+    font-family: var(--font-family);
+    font-size: var(--base-font-size);
+    color: var(--primary-color);
+    height: 60px;
+    background-image: url('../../../images/ng-icons/caret-down.svg');
+    background-position: calc(100% - 8px) center;
+    background-repeat: no-repeat;
+    background-size: 20px 20px;
+    background-color: var(--secondary-color);
+    appearance: none;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+}
+
+/* Readonly form field input */
+.form-field input[readonly],
+.form-field textarea[readonly] {
+    background-color: var(--neutral-secondary-color);
+    border-color: var(--neutral-primary-color);
+}
+
+/* Form field label */
+.form-field label {
+    position: absolute;
+    top: 30px;
+    left: 10px;
+    padding: 0;
+    font-family: var(--font-family);
+    font-size: var(--base-font-size);
+    line-height: 1;
+    transform: translateY(-50%);
+    transition: all 0.2s ease-in-out;
+    pointer-events: none;
+    background: transparent;
+}
+
+/* Form field label when input is focused or has value */
+.form-field input:focus ~ label,
+.form-field select:focus ~ label,
+.form-field textarea:focus ~ label,
+.form-field input:valid ~ label,
+.form-field select:valid ~ label,
+.form-field textarea:not(:placeholder-shown) ~ label {
+    font-size: calc(var(--base-font-size) * 0.8);
+    transform: translateY(-100%) scale(1);
+    top: 22px;
+    left: 10px;
+}
+
+/* Form field label color */
+.form-field label {
+    color: var(--neutral-primary-color);
+}
+
+.form-field.error {
+    margin-bottom: 0;
+}
+
+.form-field.error label {
+    color: var(--error-color);
+}
+/* Form field input text color */
+.form-field input,
+.form-field textarea,
+.form-field select {
+    color: var(--primary-color);
+}
+
+/* Form field error state */
+.form-field.error input,
+.form-field.error input[type="password"],
+.form-field.error textarea,
+.form-field.error select {
+    border-color: var(--error-color);
+    color: var(--error-color);
+}
+
+/*Password styles*/
+.form-field input[type="password"] {
+    width: 100%;
+    padding-top: 20px;
+    padding-left: var(--spacing-medium);
+    padding-right: calc(var(--spacing-small) + 30px);
+    border: 1px solid var(--neutral-secondary-color);
+    border-radius: var(--border-radius);
+    font-family: var(--font-family);
+    font-size: var(--base-font-size);
+    color: var(--primary-color);
+    height: 60px;
+}
+
+/*REMOVES MS EDGE EYE ICON*/
+input::-ms-reveal,
+input::-ms-clear {
+    display: none;
+}
+
+.form-field .toggle-password {
+    position: absolute;
+    top: 50%;
+    right: 10px;
+    transform: translateY(-50%);
+    background: transparent;
+    border: none;
+    outline: none;
+    cursor: pointer;
+    z-index: 2;
+}
+
+.form-field .toggle-password img {
+    width: 25px;
+    height: 25px;
+}
+
+.form-field .toggle-password:focus {
+    border: 2px solid var(--accent-one-color);
+}
+
+.form-field .help-text {
+    color: var(--neutral-primary-color);
+    font-size: calc(0.8 * var(--base-font-size));
+    margin-top: var(--spacing-small);
+    margin-left: var(--spacing-small);
+    display: flex;
+}
+
+.form-field .help-text-accent {
+    color: var(--link-color);
+    font-size: calc(0.8 * var(--base-font-size));
+    margin-top: var(--spacing-small);
+    margin-left: var(--spacing-small);
+}
+
+.pw-help-text {
+    color: var(--neutral-primary-color);
+    font-size: calc(0.8 * var(--base-font-size));
+    position:relative;
+    top: -15px;
+    left: 10px;
+}
+
+.pw-help-text-accent {
+    color: var(--link-color);
+    font-size: calc(0.8 * var(--base-font-size));
+    position:relative;
+    top: -15px;
+    left: 10px;
+}
+
+/* Readonly form field input */
+.form-field input[readonly],
+.form-field textarea[readonly] {
+    background-color: var(--neutral-secondary-color);
+    border-color: var(--neutral-primary-color);
+    cursor: not-allowed;
+}
+
+/* Readonly form field label */
+.form-field[readonly] label {
+    top: 10px;
+    left: var(--spacing-medium);
+    font-size: calc(var(--base-font-size) * 0.8);
+    color: var(--neutral-primary-color);
+    pointer-events: none;
+    transform: translateY(0%) scale(1);
+    transition: none;
+    background-color: var(--neutral-secondary-color);
+
+}
+
+/* Readonly form field input text color */
+.form-field[readonly] input,
+.form-field[readonly] textarea {
+    color: var(--neutral-primary-color);
+}
+
+.form-field-container {
+    display: flex;
+}
+
+.form-field-50 {
+    width: 50%;
+}
+
+
+/* Form field error message */
+.error-message {
+    display: flex;
+    flex-display: row;
+    color: var(--error-color);
+    font-size: calc(var(--base-font-size) * 0.8);
+    margin-top: var(--spacing-small);
+    margin-bottom: var(--spacing-small);
+}
+
+.success-message {
+    display: flex;
+    flex-display: row;
+    color: var(--success-color);
+    font-size: calc(var(--base-font-size) * 0.8);
+    margin-top: var(--spacing-small);
+    margin-bottom: var(--spacing-small);
+}
+
+.gs-autocomplete-container {
+    position: absolute;
+    top: 63px;
+    z-index: 2;
+    background-color: var(--secondary-color);
+    border: 1px solid var(--neutral-secondary-color);
+    width: 100%;
+    border-radius: var(--border-radius);
+}
+
+.gs-autocomplete-container .gs-autocomplete-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    max-height: 185px;
+    overflow-y: scroll;
+}
+
+.gs-autocomplete-container .gs-autocomplete-list .gs-autocomplete-list-item {
+    padding: 10px;
+    width: 100%;
+    border-bottom: 0.5px solid var(--neutral-secondary-color);
+}
+
+.gs-autocomplete-container .gs-autocomplete-list .gs-autocomplete-list-item:hover {
+    background-color: rgba(242,242,242,0.75);
+    cursor: pointer;
+    transition: 100ms ease-in-out;
+}
+
+.password-criteria {
+    list-style-type: none;
+    padding: 0;
+    margin: 10px 0;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.password-criteria li {
+    display: flex;
+    align-items: center;
+    margin-right: 10px;
+}
+
+.password-criteria li::before {
+    content: '';
+    width: 16px;
+    height: 16px;
+    border-radius: 50%;
+    border: 1px solid var(--primary-color);
+    margin-right: 5px;
+}
+
+.empty-circle::before {
+    background-color: var(--secondary-color);
+    border: 1px solid var(--primary-color);
+}
+
+.green-circle::before {
+    background-color: var(--success-color);
+    border: 1px solid var(--success-color) !important;
+
+}
+
+.custom-checkbox {
+    position: relative;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 24px;
+    height: 24px;
+    background-color: var(--secondary-color);
+    border: 1px solid var(--neutral-secondary-color);
+    border-radius: var(--border-radius);
+    margin-right: 10px;
+    cursor: pointer;
+}
+
+.custom-checkbox input[type="checkbox"] {
+    position: absolute;
+    opacity: 0;
+    width: 100%;
+    height: 100%;
+    cursor: pointer;
+}
+
+.checkbox-mark {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 25px;
+    height: 25px;
+    background-color: var(--accent-one-color);
+    border-radius: var(--border-radius);
+    opacity: 0;
+    pointer-events: none;
+}
+
+.custom-checkbox input[type="checkbox"]:checked + .checkbox-mark {
+    opacity: 1;
+}
+
+/* Custom Checkmark */
+.custom-checkbox input[type="checkbox"]:checked + .checkbox-mark::after {
+    content: '';
+    position: absolute;
+    top: 45%;
+    left: 50%;
+    transform: translate(-50%, -50%) rotate(-45deg);
+    width: 15px;
+    height: 8px;
+    border: 3px solid #fff;
+    border-top: none;
+    border-right: none;
+}
+
+/* Custom Checkbox Styles for unchecked state */
+.custom-checkbox input[type="checkbox"]:not(:checked) + .checkbox-mark {
+    background-color: var(--neutral-secondary-color);
+}
+
+.custom-checkbox input[type="checkbox"]:not(:checked) + .checkbox-mark::before {
+    content: '';
+    position: absolute;
+    top: 4px;
+    left: 4px;
+    width: 16px;
+    height: 16px;
+    border: 2px solid var(--neutral-primary-color);
+    border-radius: var(--border-radius);
+}
+
+.form-field input:focus,
+.form-field textarea:focus,
+.form-field select:focus {
+    border: 2px solid var(--accent-two-color);
+    outline: none;
+    border-radius: var(--border-radius);
+}
+
+.form-field input:-webkit-autofill {
+    background-color: var(--secondary-color) !important;
+    -webkit-box-shadow: 0 0 0px 1000px var(--secondary-color) inset !important;
+    transition: background-color 5000s ease-in-out 0s;
+}
+
+.form-field input:-webkit-autofill ~ label {
+    font-size: calc(var(--base-font-size) * 0.8);
+    transform: translateY(-100%) scale(1);
+    top: 22px;
+    left: 10px;
+    color: var(--neutral-primary-color);
+}

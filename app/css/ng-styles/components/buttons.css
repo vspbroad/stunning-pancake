@@ -1,0 +1,160 @@
+
+.primary-button {
+    width: 100%;
+    display: inline-block;
+    padding: var(--spacing-medium) var(--spacing-medium);
+    border: none;
+    border-radius: var(--border-radius);
+    background-color: var(--accent-one-color);
+    color: var(--accent-two-color);
+    font-size: var(--base-font-size);
+    cursor: pointer;
+    transition:
+            background-image 0.3s ease-in-out,
+            opacity 0.3s ease,
+            color 0.3s ease;
+    background-size: cover;
+}
+
+.primary-button:hover {
+    background-image: linear-gradient(
+            180deg,
+            rgba(255, 255, 255, 0.3) 0%,
+            rgba(0, 0, 0, 0.0) 100%
+    );
+    color: var(--accent-two-color);
+}
+
+
+
+.primary-button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.secondary-button {
+    width: 100%;
+    display: inline-block;
+    padding: var(--spacing-medium) var(--spacing-medium);
+    border: none;
+    border-radius: var(--border-radius);
+    background-color: var(--secondary-color);
+    color: var(--primary-color);
+    font-size: var(--base-font-size);
+    cursor: pointer;
+    transition: background-color var(--transition-duration);
+}
+
+.borderless-button {
+    width: 100%;
+    display: inline-block;
+    padding: var(--spacing-medium) var(--spacing-medium);
+    border: none;
+    background-color: transparent;
+    color: var(--accent-two-color);
+    font-size: var(--base-font-size);
+    cursor: pointer;
+    transition:
+            background-image 0.3s ease-in-out,
+            opacity 0.3s ease,
+            color 0.3s ease;
+    background-size: cover;
+}
+
+
+.borderless-button:hover {
+    background-image: linear-gradient(
+            180deg,
+            white 0%,
+            white 25%,
+            rgba(0, 0, 0, 0.20) 100%
+    );
+    color: var(--accent-two-color);
+}
+
+
+.borderless-button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.bordered-button {
+    width: 100%;
+    display: inline-block;
+    padding: var(--spacing-medium) var(--spacing-medium);
+    border: 2px solid var(--accent-two-color);
+    border-radius: var(--border-radius);
+    background-color: var(--secondary-color);
+    color: var(--accent-two-color);
+    font-size: var(--base-font-size);
+    cursor: pointer;
+    transition:
+            background-image 0.3s ease-in-out,
+            opacity 0.3s ease,
+            color 0.3s ease;
+    background-size: cover;
+}
+
+.bordered-button:hover {
+    background-image: linear-gradient(
+            180deg,
+            white 0%,
+            white 25%,
+            rgba(0, 0, 0, 0.20) 100%
+    );
+    color: var(--accent-two-color);
+}
+
+
+.bordered-button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+
+.error-bordered-button {
+    width: 100%;
+    display: inline-block;
+    padding: var(--spacing-medium) var(--spacing-medium);
+    border: 1px solid var(--primary-color);
+    border-radius: var(--border-radius);
+    background-color: var(--secondary-color);
+    color: var(--primary-color);
+    font-size: var(--base-font-size);
+    cursor: pointer;
+    transition: color var(--transition-duration);
+}
+
+.error-bordered-button:hover {
+    color: var(--primary-color);
+    transition: var(--transition-duration) ease-in-out;
+}
+
+.error-bordered-button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.button-size-small {
+    width: 190px;
+    padding: var(--spacing-small) 0;
+}
+
+.primary-button:focus,
+.bordered-button:focus,
+.borderless-button:focus,
+.secondary-button:focus,
+.error-bordered-button:focus {
+    outline: none;
+    border-radius: var(--border-radius);
+    box-shadow:
+            0 0 0 2px white,
+            0 0 0 4px var(--accent-two-color);
+    transition: box-shadow var(--transition-duration);
+}
+
+.accordion-toggle-button {
+    background: none;
+    border: none;
+}
+

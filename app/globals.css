@@ -1,0 +1,6 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root{--brand-primary:#3b82f6;--brand-bg:#f8fafc}
+body{background:var(--brand-bg)}

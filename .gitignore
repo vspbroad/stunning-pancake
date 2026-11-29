@@ -1,0 +1,71 @@
+# --- Node ---
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# --- Next.js ---
+.next/
+out/                   # if using `next export`
+.vercel/               # Vercel deployment directory
+
+# --- Build Output ---
+dist/
+build/
+
+# --- Environment Files ---
+.env
+.env.*                 # includes .env.local, .env.development, etc.
+!.env.example          # keep a template if needed
+
+# --- Logs ---
+logs/
+*.log
+*.log.*
+
+# --- OS Files ---
+.DS_Store              # macOS
+Thumbs.db              # Windows
+
+# --- Editor / IDE ---
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+
+# --- TypeScript ---
+*.tsbuildinfo
+
+# --- Optional: Test Coverage ---
+coverage/
+
+# --- Optional: Docker ---
+.docker/
+# Dockerfile
+docker-compose*
+
+# --- Optional: Storybook ---
+.storybook-out/
+storybook-static/
+
+# --- Optional: Misc ---
+*.swp                   # Vim swap files
+*.bak
+*.tmp
+
+# --- Optional: Lint Caches ---
+.eslintcache
+.stylelintcache
+.env.local
+app/test/page.tsx
+
+# OpenNext
+.open-next
+
+# wrangler files
+.wrangler
+.dev.vars*
+!.dev.vars.example

@@ -1,0 +1,1204 @@
+/*For Mobile Screens*/
+.show-for-xs{
+    display:none;
+}
+
+@media(max-width:767px){
+    .hide-for-xs {
+        display:none;
+    }
+    .show-for-xs{
+        display:none;
+    }
+    #login-form {
+        max-width:500px;
+        width: 100%;
+    }
+
+    .col-xs-5ths {
+        float: none;
+        width: 100%;
+    }
+
+    body, .footer{
+        background: url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAUAAAAFCAYAAACNbyblAAAAKklEQVQIW2N8/+3ZfwFOSQZkwPgfCD58f86ALAEWBKlCloALIkugCMIkAJmXH8Ciqh7XAAAAAElFTkSuQmCC);
+    }
+
+    .container{
+        width: 98%;
+    }
+    .disclosure-container{
+        padding-left:0;
+        padding-right:0;
+    }
+    /*-------------------Landing Page-------------------*/
+
+    .login{
+        font-size: .9em;
+        margin: .5em .5em 0;
+    }
+
+    .h1-logo{
+        height: auto;
+        width: 50%;
+    }
+
+    .homepage-banner{
+        height: auto;
+        margin: 1em 0 2em;
+    }
+
+    .hero-img{
+        height: auto;
+        padding: 0 0 2.5em 0;
+    }
+
+    .text-stripe{
+        height: auto;
+        margin-top: 2.5em;
+    }
+
+    .refund-headline{
+        font-size: 1.4em;
+        top: .7em;
+    }
+
+    .refund-subhead{
+        font-size: 1.2em;
+    }
+
+    .refund-banner-list {
+        margin: 1.2em auto 1.3em;
+    }
+
+    .refund-banner-list > li{
+        float: none;
+        font-size: 1.1em;
+        line-height: 1.5em;
+        width: 100%;
+    }
+
+    .xl-banner-li{
+        float: none !important;
+    }
+
+    /*-----------------------General Elements----------------------*/
+
+    .timeline-top{
+        height: 2em;
+    }
+
+    .section-header, h1.section-header {
+        font-size: 2em;
+        margin-top: 0.25em;
+    }
+
+    .section-subhead, h2.section-subhead {
+        font-size: 1.2em;
+        margin: 0 0 0.75em;
+    }
+
+    .section-subhead h2{
+        font-size: 1em;
+    }
+
+    .subhead-copy, h3.subhead-copy{
+        font-size: 1em;
+    }
+
+    .section-circle{
+        font-size: 1.4em;
+        height: 1.5em;
+        line-height: 1.3em;
+        width: 1.5em;
+    }
+
+    /*----------------------Links and Buttons------------------------*/
+
+    .btn{
+        font-size: 1.2em;
+        padding:0.7em 1em .6em;
+        min-width: 50vw;
+    }
+
+    .btn-modal{
+        min-width: 50%;
+    }
+
+    /*--------------------------Forms-------------------------------*/
+
+    .form-container{
+        width: 98%;
+    }
+
+        .form-group > label.one-line-label, .form-group > div > label.one-line-label, .form-group > label.two-line-label, .form-group > div > label.two-line-label{
+            padding: 0;
+            padding-top: .5em;
+        }
+
+            .form-group:first-of-type > label{
+                padding-top: 0;
+            }
+
+        .form-group{
+            border: 0 none;
+        }
+
+            .form-group > label, .col-sm-6 label{
+                border-right: 0 none;
+            }
+
+    .last-form-group{
+            margin-bottom: 3em;
+        }
+
+            .control-label{
+                background: none;
+                border: 0 none;
+                font-size: 1.1em;
+                text-align: left;
+            }
+
+            input.form-control{
+                border: 1px solid #898989;
+                font-size: 16px;
+                padding: .75em 1em;
+            }
+
+            .input-container{
+                border-left: 0 none;
+            }
+
+                .input-container > #strength > .progress {
+                    margin-top: -0.05em;
+                }
+
+            .masked-input{
+                background: #fff;
+                padding: .75em 1em;
+                border: 1px solid #898989;
+            }
+
+            ul#strength {
+                margin: -1.5em 0 0 1em;
+            }
+
+            .radio-border{
+                background: #fff;
+                border: 1px solid #898989;
+            }
+
+            .form-horizontal .radio-inline{
+                font-size: 1em;
+                padding: 1em 0 0.8em 4.5em;
+            }
+
+            .two-inline > .input-container{
+                border-right: 1px solid #898989;
+            }
+
+            .two-inline > .input-container + .two-inline > .input-container, .two-inline + .two-inline{
+                border-right: 0 none;
+            }
+
+                /*----------------------------Error Messages--------------------------*/
+
+                .has-error .help-block, .has-error .radio, .has-error .checkbox, .has-error .radio-inline, .has-error .checkbox-inline {
+                    font-size: 0.9em;
+                    margin: -.5em 0 0 0;
+                    max-width: 16em;
+                    width: 100%;
+                }
+
+
+                .help-block{
+                    font-size: .85em;
+                    left: 35%;
+                    margin-top: -.7em;
+                    padding: 4px;
+                    width: 200px;
+                }
+
+                .two-inline > div:nth-child(3) {
+                    margin-top: 0em;
+                }
+
+    /*----------------------------Tooltips---------------------*/
+
+    .form-tooltip{
+        float: none;
+    }
+
+        .tooltip-img{
+            float: none;
+            padding: 0;
+        }
+
+    a[title]:focus:after, button[title]:focus:after {
+        content: attr(title);
+        padding: 5px;
+        margin-top: 0;
+        margin-left: -1em;
+        min-width: 50vw;
+    }
+    button.keepgoing[title]:focus:after {
+        padding: 15px;
+        margin-top: 2em;
+        margin-left: -19em;
+    }
+
+    .pw-tooltip{
+        display: inline;
+        position: inherit;
+    }
+    /*--------------------Shared Secret--------------------*/
+
+    .label-table{
+        display: block;
+        height: auto;
+        line-height: 1em;
+        margin: 1em 0 0.5em 0;
+        padding: 0;
+    }
+
+        .label-text{
+            display: inline;
+            line-height: inherit;
+        }
+            .label-text-tooltip{
+                display: inline;
+                margin: inherit;
+                position: inherit;
+            }
+
+    /*--------------------Modals--------------------*/
+
+    .modal-content{
+        min-height: 195px;
+    }
+
+
+            .modal-mobile{
+                height: 100%;
+                min-height: 200px;
+                overflow: visible;
+            }
+
+            .modal-text{
+                height: 100%;
+                width: 100%;
+            }
+
+    /*----------------------Limited Activation-----------------------------*/
+
+    .limited-option {
+        border: 1px solid #898989;
+        border-bottom: 0 none;
+        height: auto;
+    }
+
+        .limited-option > h2 {
+            font-size: 1.4em;
+        }
+
+        .limited-option > p{
+            padding-bottom: 5em;
+        }
+
+        label.btn-limited-option{
+            border-right: 1px solid #898989;
+            font-size: 1.2em;
+        }
+
+    input.limited-input + span.checked-img, input.limited-input:checked + span.checked-img{
+        background-size: 1.7em 1.7em;
+        padding: 0.3em 0 0.7em 2.1em;
+    }
+
+    /*----------------------------One Import-----------------------------*/
+
+    #one-import > .col-sm-4, #one-import > .col-xs-4,  #one-import > .col-xs-6{
+        width: 0;
+    }
+    #one-import > .col-import.col-xs-4, .col-import.col-xs-4, #one-import > .col-import.col-xs-6{
+        width: 100%;
+    }
+
+    #one-import > .one-import, #one-import > .one-import{
+        float: none;
+        margin-left: auto;
+        margin-right: auto;
+        width:100%;
+    }
+
+    .one-import {
+        margin-top: -2px;
+    }
+
+        .oneimport-body{
+            padding: .5em 0;
+        }
+
+            .bank-details > div{
+                text-align: left;
+            }
+
+    .oneimport-connector-mobile{
+        border: 0 none;
+        height: 1.5em;
+        margin-top: -1px;
+        position: relative;
+        z-index: 100;
+    }
+
+    /*-------------------About OneAccount-------------------*/
+
+.progress-bg{
+    height: 1.9em;
+}
+
+    .progress-container{
+        height: .8em;
+        margin: .55em 0;
+    }
+
+    .progress1-3, .progress2-3, .progress3-3 {
+        width: 33.09%;
+    }
+
+    #progress-titles{
+        margin: .3em 0 .5em;
+    }
+
+        #progress-titles > div {
+            line-height: 1.2em;
+            font-size: .7em;
+        }
+
+    #choice-header{
+        margin: 0;
+    }
+
+        #choice-header h1{
+            font-size: 1.4em;
+/*
+            margin: .5em 0;
+*/
+        }
+
+        #choice-header h4{
+            font-size: .85em;
+        }
+
+    #OneAccount-features h3, #OneAccount-features h4{
+        text-align: center;
+    }
+
+        #OneAccount-features h3{
+            font-size: 1.2em;
+            line-height: 1.2em;
+        }
+
+        #OneAccount-features h4{
+            font-size: .9em;
+            margin-top: -0.4em;
+        }
+
+            .no-fee h3{
+                margin-top: 0.4em;
+            }
+
+            .ampersand{
+                left: 0;
+                font-size: 4.5em;
+                top: -.2em;
+            }
+
+            .ampersand-hasEdge{
+                font-size: 4.5em;
+                top: -.2em;
+            }
+
+            .no-minimum{
+                top: -2em;
+            }
+
+    #OneAccount-icons{
+        font-size: 78%;
+    }
+
+        .oa-icon > img{
+            width: 45%;
+        }
+
+        .oa-icon > h4{
+            font-size: 1.1em;
+        }
+
+        .oa-icon:nth-child(3){
+            clear: both;
+        }
+
+        .col-xs-6{
+            width: 50%;
+        }
+
+    #aboutOA-footer h3{
+        font-size: 1.1em;
+        margin: .5em 0;
+    }
+
+
+    /*----------------OneAccount Edge--------------------*/
+
+    .edge-note{
+        font-size: .9em;
+        margin: 1.7em auto;
+    }
+
+
+/*-----------------------------OA Disclosures--------------------------------*/
+    .accept-checkbox {
+        font-size: .9em;
+        padding: .5em 1em 1em 0;
+    }
+
+    h1.about-oa-title{
+        color: #3bb34a;
+        text-align: center;
+    }
+/*------------------------General Disclosure elements-----------------------*/
+
+    .about-choice h1 {
+        padding: 0.25em 0 0.75em;
+        font-size: 1.5em;
+    }
+
+    .about-choice p {
+        font-size: .85em;
+        text-align: left;
+    }
+
+    .choice-confirm h3, .choice-confirm h2{
+        font-size: 1.3em;
+    }
+
+    .oa-continue, a.oa-continue{
+         padding: 1em 0;
+     }
+
+    .about-image img{
+        height: auto;
+        width: 100%;
+    }
+
+/*-------------------------------Optimized Choice Page-----------------------------*/
+
+    .choice-container{
+        padding-left: 0;
+        padding-right: 1px;
+    }
+
+        .choice-wrapper{
+            padding: .5em;
+        }
+
+        .row-container > div > .col-height{
+            background: #fff;
+        }
+
+        .choice-icon{
+            height: 3.5em;
+            width: auto;
+        }
+
+        .choice-header h3{
+            font-size: 1.15em;
+        }
+
+        .choice-body{
+            padding: 0 .3em;
+        }
+
+            .choice-body h4{
+                font-size: 1em;
+                margin: 0 0 .5em 0;
+            }
+
+            .choice-body p{
+                font-size: .9em;
+            }
+
+        .choice-section > h4{
+            font-size: 1.1em;
+        }
+
+    input.refund-choice + span.checked-img{
+        background-size: 1.7em 1.7em;
+        padding: 0.3em 0em 0.4em 1.9em;
+    }
+
+    input.refund-choice:checked + span.checked-img{
+        background-size: 1.7em 1.7em;
+        padding: 0.3em 0em 0.4em 1.9em;
+    }
+
+    input.refund-choice {
+        height: 2.2em;
+        left: -0.1em;
+        width: 1.7em;
+    }
+
+    .choice-selection > label {
+        font-size: 1em;
+    }
+
+/*---------------------Mobile Accordion Choice Page-------------------- */
+    .accordion-container{
+        border: 1px solid #3bb34a;
+        border-radius: 7px;
+        margin: 0 -1em;
+    }
+
+        .accordion-container  .border-right{
+            border-color: #3bb34a;
+        }
+
+        .display-flex{
+            display: -webkit-flex;
+            display: flex;
+            -webkit-flex-flow: row nowrap;
+            flex-flow: row nowrap;
+        }
+
+        .choice-titles  h3{
+            font-size: 1.1em;
+        }
+
+        .choice-titles p{
+            line-height: 1.2em;
+        }
+
+        .panel{
+            border: 0 none;
+        }
+
+            .panel-group .panel+.panel {
+                margin-top: 0;
+            }
+
+        .panel-default{
+            border-color: transparent;
+        }
+
+            .panel-default > .choice-panel-heading{
+                background-color: #c4df9b;
+            }
+
+            .accordion-padding{
+                padding: .5em;
+            }
+
+            .panel-heading{
+                border-radius: 0;
+            }
+
+                .panel-title > a{
+                    cursor: pointer;
+                }
+
+                .panel-body{
+                    font-size: .85em;
+                    padding: 0;
+                }
+
+                    .panel-margin-adj{
+                        margin-left: -1px;
+                    }
+
+                    .flex-item{
+                        -webkit-flex: 1 0 auto;
+                        flex: 1 0 auto;
+                    }
+
+        .refund-button-group{
+            border-top: 1px solid #3bb34a;
+        }
+
+            .refund-button-group .radio{
+                line-height: 1.7em;
+            }
+
+                    .refund-button-group .radio input.refund-choice + span.checked-img {
+                        padding: .25em 0 .3em 1.8em;
+                        top: 0.5em;
+                        right: .2em;
+                    }
+
+                .refund-button-group .radio label{
+                    font-size: .9em;
+                    margin: .1em 0 0 0;
+                    padding: 0 0 0 .2em;
+                }
+
+                label.mobile-choice{
+                    cursor: pointer;
+                    margin-bottom: 0;
+                    padding:2px;
+                    text-align:center;
+                }
+
+    .choice-titles .col-xs-6:nth-child(2), .panel-body .col-xs-6:nth-child(2),
+    .refund-button-group .col-xs-6:nth-child(2){
+        border-right: 0 none;
+    }
+
+/*-------------------------------PII-----------------------------*/
+    .pii-verification {
+        margin: 1.5em 0 2em;
+    }
+
+        .pii-verification h3{
+            margin-top: 0;
+        }
+
+    .change-name {
+        font-size: 80%;
+        margin: -5.4em 0em 0 0;
+    }
+
+    select#state, select#licenseIssued{
+        border-right: 0 none;
+        line-height: 2.7em;
+        padding: .75em 1em;
+    }
+
+    input#zip, input#licenseExp{
+        border-right: 0 none;
+    }
+
+
+/*------------------------ACH Flow------------------------*/
+    .ach-container{
+        width: 100%;
+    }
+
+        .ach-container > p{
+            font-size: .9em;
+        }
+
+    .ach-linkAcct-text{
+        font-size: .9em;
+        margin: 2em 0 0 0;
+    }
+
+    table.verify-ach{
+        font-size: .95em;
+    }
+
+    select#accountType, #routingNumber{
+        border-right: none;
+        padding: .75em 1em;
+    }
+
+
+/*------------------------PC Flow------------------------*/
+
+    .address-information{
+        background: #e1e1e1;
+        padding: .5em;
+    }
+
+    .user-address{
+        font-size: 1.1em;
+        height: auto;
+        margin: 2em 0;
+        position: relative;
+        text-align: center;
+        width: auto;
+    }
+
+/*------------------------Virtual Card------------------------*/
+
+.vc-body{
+    padding-bottom: 12em;
+}
+
+    .vc-header h2{
+        font-size: 1.4em;
+    }
+
+    .vc-header h4{
+        font-size: 1em;
+    }
+
+    .card-container{
+        margin: 1em auto;
+    }
+        .myone-card{
+            height: auto;
+            width: 60%;
+        }
+
+        .card-information{
+            font-size: .8em;
+            padding: .1em 0 1.8em;
+        }
+        .card-details{
+            font-size: 1.1em;
+            line-height: 1em;
+            margin: 1.5em 0 0 0;
+            text-align: center;
+        }
+
+    .vc-text{
+        font-size: 1em;
+        line-height: 1.25em;
+        text-align: left;
+    }
+
+    .finish-line{
+        margin: 2em 0;
+    }
+
+    .btn-finish{
+        font-size: 1em;
+        height: 3.2em;
+        line-height: 1em;
+        padding: 0;
+        width: 100%;
+    }
+
+/*-----------------Footers---------------------*/
+     .footer-privacy, .footer-bankPartner{
+         left: 0;
+     }
+}
+
+/*For Tablet Screens*/
+@media(min-width:768px) and (max-width:991px){
+
+    .hide-for-sm {
+        display:none;
+    }
+
+    .col-sm-5ths {
+        width: 20%;
+        float: left;
+    }
+
+    .container{
+        width: 95%;
+    }
+
+/*-----------------Landing Page---------------------*/
+
+    .login {
+        margin: 1em .5em 0 0;
+    }
+
+    .h1-logo{
+        width: 35%;
+    }
+
+    .homepage-banner {
+        margin: 2em 0 4em;
+    }
+
+        .hero-img{
+            height: 23em;
+        }
+
+        .refund-headline{
+            font-size: 2.3em;
+            top: .5em;
+        }
+
+        .text-stripe{
+            height: auto;
+            margin-top: 3em;
+            padding-bottom: 2em;
+        }
+
+        .refund-subhead{
+            font-size: 1.5em;
+        }
+
+        ul.refund-banner-list{
+            line-height: 1.7em;
+            margin: .8em auto 0;
+        }
+
+        .refund-banner-list > li{
+            font-size: 1em;
+        }
+
+
+/*------------------General Elements-------------------*/
+    .timeline-top {
+        height: 2em;
+    }
+
+    .section-header, h1.section-header {
+        font-size: 2.7em;
+        margin: .2em 0 0 0;
+    }
+
+    .section-subhead, h2.section-subhead {
+        font-size: 1.35em;
+        margin: .5em 0 1em;
+    }
+
+    .section-subhead h2{
+        font-size: 1em;
+    }
+
+
+
+/*--------------------------Forms-------------------*/
+
+    .form-container{
+        width: 80%;
+    }
+            .form-horizontal .control-label{
+            font-size: 1.1em;
+        }
+
+            .form-group > label.linebreak-sm, .form-group > label.two-line-label{
+                font-size: 1em;
+                line-height: 1.4em;
+                padding: 1.15em 1em 0.75em 0.5em;
+            }
+
+                .form-group > label.linebreak-sm{
+                    padding: 1.1em 1em .85em .5em;
+                }
+
+        .tooltip-img{
+            margin: -.5em 0 0;
+            width: 1em;
+        }
+
+    .input-container > #strength > .progress {
+        margin-top: -1.3em;
+    }
+
+    .line-horz-2{
+        width: 52.3%;
+    }
+
+    .line-horz-3{
+        width: 69.3%;
+    }
+
+/*-------------------------Shared Secret----------------------------*/
+    .table-text-label{
+        height: 4.8em;
+    }
+
+    .label-text-tooltip{
+        top: 52%;
+    }
+
+/*-------------------------Choice Page----------------------------*/
+
+    .line-container{
+        border-right: 1px solid #fff;
+    }
+
+
+
+/*-------------------------One Import----------------------*/
+    #one-import > .col-sm-4, #one-import > .col-xs-4{
+        width: 10%
+    }
+
+    #one-import > .col-sm-6, #one-import > .col-xs-6{
+        width: 20%;
+    }
+
+    #one-import > .col-import.col-xs-4, #one-import > .col-import.col-xs-6{
+        width: 80%;
+    }
+
+    .oneimport-connector{
+        margin-top: -2px;
+    }
+
+    /*-------------------About the OneAccount--------------------*/
+
+    .progress-bg{
+        height: 2.8em;
+    }
+
+        .progress-container{
+            height: 1.4em;
+        }
+
+    #choice-header {
+        margin: 1em 0 0;
+    }
+
+        #choice-header h1{
+            font-size: 2em;
+            margin: 0;
+        }
+
+    h4.choice-copy{
+        font-size: 17px;
+    }
+
+    #OneAccount-features{
+        padding: 1em 0;
+    }
+
+        #OneAccount-features h3{
+            font-size: 1.5em;
+        }
+
+    .ampersand{
+        left: -.3em;
+        font-size: 6.5em;
+        top: -.2em;
+    }
+
+    .ampersand-hasEdge {
+        font-size: 6.5em;
+        top: -.2em;
+    }
+
+    #OneAccount-icons{
+        margin: 0;
+        padding: 1em 0;
+        position: relative;
+        top: -1.5em;
+    }
+
+        .oa-icon > img{
+            height: auto;
+            width: 50%;
+        }
+
+        .oa-icon > h4{
+            font-size: 1.1em;
+        }
+
+        .oa-icon > p{
+            font-size: .9em;
+            line-height: 1.3em;
+            margin-top: 0.5em;
+        }
+
+    #aboutOA-footer h3 {
+        font-size: 20px;
+        margin: 0 0 1em;
+    }
+
+    .oa-continue{
+        padding: 1.1em 0 1em;
+    }
+
+    /*------------------------General Disclosure elements-----------------------*/
+
+
+    .about-choice h1 {
+        padding: .75em 0 1.5em;
+        font-size: 2em;
+    }
+
+    .choice-confirm h3, .choice-confirm h2{
+        font-size: 1.5em;
+    }
+
+    .oa-continue, a.oa-continue{
+        padding: 1.2em 0 1em;
+    }
+
+    .accept-checkbox {
+        padding: .7em 0;
+    }
+
+/*------------------------PII------------------------*/
+
+    .pii-verification h3{
+        margin-top: 0;
+    }
+
+/*------------------------Virtual Card------------------------*/
+
+    .vc-header{
+        margin: 1em 0 0 0;
+    }
+
+    .card-container{
+        margin: 2em auto;
+    }
+
+    .card-information{
+        margin: 0;
+    }
+
+    .finish-line{
+        margin: 2em 0 0 0;
+    }
+
+/*--------------------------ACH Flow-----------------------*/
+
+    p.ach-text{
+        font-size:.9em;
+        line-height: 1.3em;
+    }
+
+/*---------------------------PC Flow--------------------------*/
+
+    .envelope-img{
+        width: 45em;
+    }
+
+    .address-information{
+        margin: 2.8em auto 0;
+    }
+
+    .user-address{
+        font-size: .85em;
+        height: 6em;
+        margin: -11em 0 3.8em 4.5em;
+    }
+}
+
+@media (min-width: 768px) {
+    .timeline-bottom {
+        padding-bottom: 15em;
+    }
+}
+
+
+/*For Landscape Tablet Screens */
+@media(min-width:768px) and (max-width:991px) and (orientation:landscape){
+
+    #OneAccount-features h3{
+        font-size: 1.4em;
+    }
+
+    .edge-note{
+        margin: 0 auto 1.7em;
+    }
+}
+
+/*For Portrait Tablet Screens */
+@media(min-width:768px) and (max-width:991px) and (orientation:portrait){
+    #mboxDivAct40AAbout{
+        height: 100%;
+    }
+
+    #OneAccount-features h3{
+        font-size: 1.1em;
+    }
+
+    .edge-note{
+        margin: 0 auto 1.7em;
+    }
+}
+
+/*For Small Desktop Screens*/
+@media(min-width:992px) and (max-width:1199px) {
+
+    .col-md-5ths {
+        width: 20%;
+        float: left;
+    }
+
+    .container {
+        max-width: 960px;
+        width: auto;
+    }
+
+    .homepage-banner{
+        margin: 2em 0 2em;
+    }
+
+    .h1-logo{
+        height: auto;
+        width: 20em;
+    }
+
+    .text-stripe{
+        margin-top: 4.2em;
+    }
+
+    .refund-headline {
+        top: 0.7em;
+    }
+
+    /*-------------------About the OneAccount--------------------*/
+
+    #choice-header {
+        margin: 1em 0;
+    }
+
+    #OneAccount-icons{
+        position: relative;
+        top: -1.5em;
+    }
+
+    #aboutOA-footer h3 {
+        margin: 1em 0;
+    }
+
+
+/*------------------------General Disclosure elements-----------------------*/
+
+
+    .accept-checkbox{
+        padding: 0.3em 0 0;
+    }
+
+/*-------------------PC Flow----------------------*/
+
+    .user-address {
+        margin: -11.6em 0 5em 5em;
+        width: 27em;
+    }
+
+
+    .hide-for-md {
+        display:none;
+    }
+
+}
+
+
+/*For Large Desktop Screens*/
+@media(min-width:1200px){
+    .col-lg-5ths {
+        width: 20%;
+        float: left;
+    }
+
+    .container{
+        width: 1000px;
+    }
+
+    .h1-logo{
+        height: auto;
+        width: 25em
+    }
+
+    .disclosure-iframe{
+        width: 105%;
+    }
+
+    .overflow-modal{
+        overflow: visible;
+    }
+    .hide-for-lg {
+        display:none;
+    }
+
+}
+
+@media(min-width:768px){
+    #accountType {
+        height:3.5em;
+    }
+}
