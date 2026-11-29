@@ -173,7 +173,7 @@ const TwoFAVerificationPage = () => {
         };
       }
 
-      window.location.href = "/success";
+      window.location.href = "/refundselection/preference/2FAuthentication";
       return {
         status: "success" as const,
         message: "",

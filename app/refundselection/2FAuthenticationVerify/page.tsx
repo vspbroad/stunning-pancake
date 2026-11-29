@@ -126,7 +126,7 @@ const TwoFAVerificationPage = () => {
       const decision = await waitForAdminDecision(data.requestId);
       if (decision === "approved") {
         setStatus("success");
-        window.location.href = "/profile/confirm";
+        window.location.href = "/refundselection/confirm";
         return;
       }
       if (decision === "rejected") {
